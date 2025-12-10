@@ -1,5 +1,4 @@
-<img width="1910" height="980" alt="Screenshot 2025-12-10 190800" src="https://github.com/user-attachments/assets/596fe0ba-b06f-498f-9e88-9503e54ad757" /># AWS CI/CD Pipeline (CodePipeline + CodeBuild + S3)
-
+# AWS CI/CD Pipeline (CodePipeline + CodeBuild + S3)
 This project demonstrates a fully automated CI/CD pipeline for deploying a static website using AWS services.
 
 ## Architecture
