@@ -36,5 +36,6 @@ my-cicd-project/
 <img width="1910" height="980" alt="Screenshot 2025-12-10 190800" src="https://github.com/user-attachments/assets/29ee1570-d9d6-42b1-932a-247382c6b1b9" />
 <img width="1916" height="829" alt="Screenshot 2025-12-10 190941" src="https://github.com/user-attachments/assets/fc9e46ff-2d89-47d7-a774-233a439d9f5f" />
 
-
+## Video
+https://github.com/user-attachments/assets/4c5b8d57-d306-4cde-a7e7-f4f142ef38b4
 
