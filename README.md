@@ -20,8 +20,8 @@ This project demonstrates a fully automated CI/CD pipeline for deploying a stati
 my-cicd-project/
 │── buildspec.yml
 │── index.html
-│── css/
-│── js/
+│── css/style.css
+│── js/script.js
 │── README.md
 
 ## How to Use
