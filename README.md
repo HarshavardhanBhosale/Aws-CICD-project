@@ -30,3 +30,11 @@ my-cicd-project/
 3. Create CodeBuild project  
 4. Create CodePipeline  
 5. Push changes → updates website automatically
+
+## Images
+<img width="1541" height="774" alt="Screenshot 2025-12-10 190216" src="https://github.com/user-attachments/assets/7c1d04b6-e7cc-4264-aaca-eff271566437" />
+<img width="1907" height="878" alt="Screenshot 2025-12-10 191401" src="https://github.com/user-attachments/assets/c3822671-95d4-45f2-b564-1fa4d0f50607" />
+
+## Video
+
+
